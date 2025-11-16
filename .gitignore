@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IntelliJ IDEA
 .idea/
 *.iml
@@ -29,11 +30,30 @@ logs/
 # Package Files
 *.jar
 *.war
+=======
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+>>>>>>> fc7d2a0b9ad2b7a8e51a6354932e5eca759f7e5a
 *.ear
 *.zip
 *.tar.gz
 *.rar
 
+<<<<<<< HEAD
 # Virtual machine crash logs
 hs_err_pid*
 
@@ -46,3 +66,8 @@ uploads/
 # OS
 .DS_Store
 Thumbs.db
+=======
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+>>>>>>> fc7d2a0b9ad2b7a8e51a6354932e5eca759f7e5a
